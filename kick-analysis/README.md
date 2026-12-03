@@ -21,3 +21,14 @@ python render_replay.py
 Use A and D to step one frame, W and S to step ten frames, and Q to quit the frame viewer. Record the zero-based frame numbers in `markers.json`. Let the renderer finish to save `first-draft.mp4`.
 
 The markers are hand-selected. The separate camera views support visual comparison, but do not establish a common physical height scale.
+
+## Hand-traced replay
+
+`first-post.mp4` shows the synced kicks followed by four hand-traced comparisons. To recreate it with the original clips and `first-draft.mp4`, run:
+
+```powershell
+python -m pip install --target packages imageio-ffmpeg
+python trace_preview.py
+```
+
+The trace coordinates are specific to the original footage.
