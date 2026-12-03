@@ -1,0 +1,20 @@
+{
+  "me": {
+    "file": "me.mp4",
+    "label": "me",
+    "takeoff_frame": 46,
+    "highest_hip_frame": 56,
+    "highest_foot_frame": 67,
+    "extension_frame": 68,
+    "capture_fps": 30
+  },
+  "athlete": {
+    "file": "athlete.mp4",
+    "label": "JANG UN TAE",
+    "takeoff_frame": 70,
+    "highest_hip_frame": 78,
+    "highest_foot_frame": 88,
+    "extension_frame": 89,
+    "capture_fps": 30
+  }
+}
